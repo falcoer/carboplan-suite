@@ -1,0 +1,19 @@
+{
+  "name": "carboplan-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular architecture modeling, discovery, validation and export toolkit.",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "check": "pnpm -r check",
+    "test": "pnpm -r test",
+    "carbo-export": "pnpm --filter @carboplan/export carbo-export"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
