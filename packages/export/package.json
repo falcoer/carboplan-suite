@@ -1,0 +1,24 @@
+{
+  "name": "@carboplan/export",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CarboPlan export engine for generating installable architecture prototypes.",
+  "type": "module",
+  "bin": {
+    "carbo-export": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "carbo-export": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "yaml": "^2.6.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}
